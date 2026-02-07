@@ -1,2 +1,2 @@
-Git Day 1:
-Learning basic commands:`
+Git Day 2:
+Practicing branches and commits.
